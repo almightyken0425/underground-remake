@@ -11,7 +11,7 @@
 - Spec git 位於 `no3_product_specs/no1_concept/`
 - Design 容器目前預留
 - Impl 尚未建立
-- Module 配對以 `decision_framework_router` 的註冊表為準
+- Module 配對以 `product-scope` 的註冊表為準
 
 ---
 
@@ -35,9 +35,9 @@
 
 ## 原生工作規則
 
-- 任何改動先使用 `decision_framework_router`
-- Markdown 改動使用 `universal_writing_linter`
-- Spec 文件改動先使用 `spec_writer`
+- 任何改動先使用 `product-scope`
+- Markdown 改動使用 `doc-markdown`
+- Spec 文件改動先使用 `code-spec`
 - 不得假設 Design 或 Impl 已存在
 - 新增下游前先補上游對應
 - 跨層 branch 名稱必須一致
