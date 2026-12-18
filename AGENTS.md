@@ -4,6 +4,7 @@
 - 產品目前是概念階段遊戲
 - 目前沒有 Design git
 - 目前沒有 Impl git
+- 路線圖中的引擎屬規劃。已登記的 `no1_concept` 僅有概念規格，不能據此宣稱程式或效能已驗證。
 
 ## 多層 git 結構
 
@@ -11,7 +12,7 @@
 - Spec git 位於 `no3_product_specs/no1_concept/`
 - Design 容器目前預留
 - Impl 尚未建立
-- Module 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
